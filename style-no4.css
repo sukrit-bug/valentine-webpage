@@ -1,0 +1,60 @@
+/* Global reset and font */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to bottom, #fffaf5, #ffeef2); /* soft pastel gradient */
+    font-family: 'Georgia', serif;  /* nostalgic, classic font */
+    color: #333;                     /* soft dark grey for text */
+    line-height: 1.8;
+    text-align: center;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    max-width: 500px;
+    margin: 20px;
+}
+
+/* Fade-in text animation */
+.fade-text {
+    opacity: 0;
+    font-size: 1.5rem;
+    animation: fadeUp 2s ease forwards;
+}
+
+/* Delays for each line */
+.delay1 { animation-delay: 1.5s; }
+.delay2 { animation-delay: 3s; }
+.delay3 { animation-delay: 4.5s; }
+.delay4 { animation-delay: 6s; }  /* first line of second part */
+.delay5 { animation-delay: 7.5s; } /* second line of second part */
+.delay6 { animation-delay: 9s; }   /* third line of second part */
+
+/* Keyframes for fade-up effect */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Optional: italicize second part for nostalgic effect */
+.fade-text em {
+    font-style: italic;
+}

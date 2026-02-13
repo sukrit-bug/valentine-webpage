@@ -1,0 +1,55 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to bottom, #fffaf5, #ffeef2);
+    font-family: 'Georgia', serif;
+    color: #333;
+    line-height: 1.8;
+    text-align: center;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    max-width: 500px;
+    margin: 20px;
+}
+
+/* Fade-in text animation */
+.fade-text {
+    opacity: 0;
+    font-size: 1.5rem;
+    animation: fadeUp 2s ease forwards;
+}
+
+/* Delays for fade-in */
+.delay1 { animation-delay: 1.5s; }
+.delay2 { animation-delay: 3s; }
+.delay3 { animation-delay: 4.5s; }
+.delay4 { animation-delay: 6s; }
+.delay5 { animation-delay: 7.5s; }
+.delay6 { animation-delay: 9s; }
+.delay7 { animation-delay: 10.5s; }
+.delay8 { animation-delay: 12s; }
+
+/* Fade-up keyframes */
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Italics for reflective/mature lines */
+.fade-text em {
+    font-style: italic;
+}
